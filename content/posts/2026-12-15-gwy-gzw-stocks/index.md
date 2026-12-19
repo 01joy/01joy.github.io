@@ -11,8 +11,22 @@ tags: ["国资委"]
     --main-width: 1920px;
 }
 
+.post-content table th,
+.post-content table td {
+    border: 1px solid var(--border);
+    text-align: center !important;
+    vertical-align: middle !important;
+}
+
+.post-content table th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: var(--theme);
+    font-weight: bold;
+}
 </style>
-<table>
+<table style="display: table; overflow: visible; width: fit-content; margin: 0 auto; border: 1px solid var(--border); border-collapse: collapse;">
     <thead>
         <tr>
             <th>控股集团</th>
