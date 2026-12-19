@@ -6,6 +6,9 @@ categories: ["财商"]
 tags: ["国资委"]
 ---
 {{< rawhtml >}}
+
+<p align="center"><a href="http://www.sasac.gov.cn/n2588045/n27271785/n27271792/c14159097/content.html" target="_blank">央企名录</a></p>
+
 <style>
 :root {
     --main-width: 1920px;
@@ -30,8 +33,8 @@ tags: ["国资委"]
 </style>
 <table style="display: table; overflow: visible; width: fit-content; table-layout: fixed; margin: 0 auto; border: 1px solid var(--border); border-collapse: collapse;">
     <colgroup>
-        <col style="width: 30px;">
-        <col style="width: 220px;">
+        <col style="width: 40px;">
+        <col style="width: 190px;">
         <col style="width: 100px;">
         <col style="width: 200px;">
         <col style="width: 140px;">
@@ -100,6 +103,56 @@ tags: ["国资委"]
         <td>2016-06-06</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sh601611/nc.shtml" target="_blank">601611</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh601611.gif"></td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td><a href="https://www.spacechina.com/n25/index.html" target="_blank">中国航天科技集团有限公司</a></td>
+        <td><a href="https://www.spacesat.com.cn/" target="_blank">中国卫星</a></td>
+        <td>宇航制造和卫星应用</td>
+        <td>国防军工-<br>航天装备Ⅱ-<br>航天装备Ⅲ</td>
+        <td>1997-09-08</td>
+        <td><a href="https://finance.sina.com.cn/realstock/company/sh600118/nc.shtml" target="_blank">600118</a></td>
+        <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh600118.gif"></td>
+    </tr>
+    <tr>
+        <td>7</td>
+        <td><a href="https://www.spacechina.com/n25/index.html" target="_blank">中国航天科技集团有限公司</a></td>
+        <td><a href="https://www.ht-saae.com/" target="_blank">航天机电</a></td>
+        <td>主要从事汽车零部件、汽车热交换系统,太阳能光伏产品、复合材料及其产品生产和销售。</td>
+        <td>电力设备-<br>光伏设备-<br>光伏电池组件</td>
+        <td>1997-09-08</td>
+        <td><a href="https://finance.sina.com.cn/realstock/company/sh600151/nc.shtml" target="_blank">600151</a></td>
+        <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh600151.gif"></td>
+    </tr>
+    <tr>
+        <td>8</td>
+        <td><a href="https://www.spacechina.com/n25/index.html" target="_blank">中国航天科技集团有限公司</a></td>
+        <td><a href="http://www.china-htdl.com/" target="_blank">航天动力</a></td>
+        <td>智能燃气表计量系统、泵及泵系统、液力传动产品、电机、建筑安装、化工装备、一体化节能业务包括合同能源管理。</td>
+        <td>国防军工-<br>航天装备Ⅱ-<br>航天装备Ⅲ</td>
+        <td>2003-04-08</td>
+        <td><a href="https://finance.sina.com.cn/realstock/company/sh600343/nc.shtml" target="_blank">600343</a></td>
+        <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh600343.gif"></td>
+    </tr>
+    <tr>
+        <td>9</td>
+        <td><a href="https://www.spacechina.com/n25/index.html" target="_blank">中国航天科技集团有限公司</a></td>
+        <td><a href="http://www.catec-ltd.cn/" target="_blank">航天电子</a></td>
+        <td>主要从事测控通信、机电组件、集成电路、惯性导航以及其他航天技术应用产品的研发、生产和销售。航天精密惯性仪表专业制造、液浮惯性器件制造、光纤陀螺及光纤传感系统制造、电线电缆产品制造、位置姿态测量系统解决方案服务。</td>
+        <td>国防军工-<br>航天装备Ⅱ-<br>航天装备Ⅲ</td>
+        <td>1995-11-15</td>
+        <td><a href="https://finance.sina.com.cn/realstock/company/sh600879/nc.shtml" target="_blank">600879</a></td>
+        <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh600879.gif"></td>
+    </tr>
+    <tr>
+        <td>10</td>
+        <td><a href="https://www.spacechina.com/n25/index.html" target="_blank">中国航天科技集团有限公司</a></td>
+        <td><a href="https://www.luckyfilm.com/" target="_blank">乐凯胶片</a></td>
+        <td>主营方向为影像材料、新能源材料,主营产品有太阳能电池背板、医用干式片、工业探伤胶片、彩色相纸、信息影像材料加工用药液、锂离子电池隔膜等产品。</td>
+        <td>基础化工-<br>塑料-<br>膜材料</td>
+        <td>1998-01-22</td>
+        <td><a href="https://finance.sina.com.cn/realstock/company/sh600135/nc.shtml" target="_blank">600135</a></td>
+        <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh600135.gif"></td>
     </tr>
 </table>
 
