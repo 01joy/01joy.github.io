@@ -30,13 +30,13 @@ tags: ["国资委"]
 </style>
 <table style="display: table; overflow: visible; width: fit-content; table-layout: fixed; margin: 0 auto; border: 1px solid var(--border); border-collapse: collapse;">
     <colgroup>
-        <col style="width: 40px;">
-        <col style="width: 250px;">
+        <col style="width: 30px;">
+        <col style="width: 220px;">
         <col style="width: 100px;">
         <col style="width: 200px;">
         <col style="width: 120px;">
-        <col style="width: 120px;">
-        <col style="width: 100px;">
+        <col style="width: 110px;">
+        <col style="width: 90px;">
         <col style="width: 500px;">
     </colgroup>
     <thead>
