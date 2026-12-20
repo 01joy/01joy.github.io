@@ -154,6 +154,76 @@ tags: ["国资委"]
         <td><a href="https://finance.sina.com.cn/realstock/company/sh600135/nc.shtml" target="_blank">600135</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh600135.gif"></td>
     </tr>
+    <tr>
+        <td>11</td>
+        <td><a href="https://www.spacechina.com/n25/index.html" target="_blank">中国航天科技集团有限公司</a></td>
+        <td><a href="https://www.china-ceco.com/default/index.html" target="_blank">航天工程</a></td>
+        <td>以航天粉煤加压气化技术为核心,专业从事煤气化技术及关键设备的研发、工程设计、技术服务、设备成套供应及工程总承包。</td>
+        <td>机械设备-<br>专用设备-<br>能源及重型设备</td>
+        <td>2015-01-28</td>
+        <td><a href="https://finance.sina.com.cn/realstock/company/sh603698/nc.shtml" target="_blank">603698</a></td>
+        <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh603698.gif"></td>
+    </tr>
+    <tr>
+        <td>12</td>
+        <td><a href="https://www.spacechina.com/n25/index.html" target="_blank">中国航天科技集团有限公司</a></td>
+        <td><a href="https://www.aimtcl.com/" target="_blank">航天智造</a></td>
+        <td>热敏磁票、磁条及磁卡的研发、生产和销售。</td>
+        <td>电子-<br>电子化学品Ⅱ-<br>电子化学品Ⅲ</td>
+        <td>2015-04-23</td>
+        <td><a href="https://finance.sina.com.cn/realstock/company/sz300446/nc.shtml" target="_blank">300446</a></td>
+        <td><img src="https://image.sinajs.cn/newchart/monthly/n/sz300446.gif"></td>
+    </tr>
+    <tr>
+        <td>13</td>
+        <td><a href="https://www.spacechina.com/n25/index.html" target="_blank">中国航天科技集团有限公司</a></td>
+        <td><a href="https://www.asiet.net/#/" target="_blank">航天智装</a></td>
+        <td>铁路车辆运行安全检测及检修系统、智能测试仿真系统和微系统与控制部组件、核工业及特殊环境自动化装备。</td>
+        <td>计算机-<br>计算机设备-<br>其他计算机设备</td>
+        <td>2015-05-15</td>
+        <td><a href="https://finance.sina.com.cn/realstock/company/sz300455/nc.shtml" target="_blank">300455</a></td>
+        <td><img src="https://image.sinajs.cn/newchart/monthly/n/sz300455.gif"></td>
+    </tr>
+    <tr>
+        <td>14</td>
+        <td><a href="https://www.spacechina.com/n25/index.html" target="_blank">中国航天科技集团有限公司</a></td>
+        <td><a href="http://www.htchuav.com" target="_blank">航天彩虹</a></td>
+        <td>从事无人机整机产品和应用服务;电容器薄膜和太阳能电池背材膜、光学膜、锂离子电池隔膜等的制造和销售。</td>
+        <td>国防军工-<br>航空装备Ⅱ-<br>航空装备Ⅲ</td>
+        <td>2010-04-13</td>
+        <td><a href="https://finance.sina.com.cn/realstock/company/sz002389/nc.shtml" target="_blank">002389</a></td>
+        <td><img src="https://image.sinajs.cn/newchart/monthly/n/sz002389.gif"></td>
+    </tr>
+    <tr>
+        <td>15</td>
+        <td><a href="https://www.spacechina.com/n25/index.html" target="_blank">中国航天科技集团有限公司</a></td>
+        <td><a href="http://www.chinasatcom.com/" target="_blank">中国卫通</a></td>
+        <td>卫星空间段运营及相关应用服务。</td>
+        <td>国防军工-<br>航天装备Ⅱ-<br>航天装备Ⅲ</td>
+        <td>2019-06-28</td>
+        <td><a href="https://finance.sina.com.cn/realstock/company/sh601698/nc.shtml" target="_blank">601698</a></td>
+        <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh601698.gif"></td>
+    </tr>
+    <tr>
+        <td>16</td>
+        <td><a href="https://www.spacechina.com/n25/index.html" target="_blank">中国航天科技集团有限公司</a></td>
+        <td><a href="https://www.zthj.com/" target="_blank">中天火箭</a></td>
+        <td>小型固体火箭及其延伸产品的研发、生产和销售。</td>
+        <td>国防军工-<br>航天装备Ⅱ-<br>航天装备Ⅲ</td>
+        <td>2020-09-25</td>
+        <td><a href="https://finance.sina.com.cn/realstock/company/sz003009/nc.shtml" target="_blank">003009</a></td>
+        <td><img src="https://image.sinajs.cn/newchart/monthly/n/sz003009.gif"></td>
+    </tr>
+    <tr>
+        <td>17</td>
+        <td><a href="https://www.spacechina.com/n25/index.html" target="_blank">中国航天科技集团有限公司</a></td>
+        <td><a href="https://www.bjsasc.com/" target="_blank">航天软件</a></td>
+        <td>以神通数据库和AVIDMFoundation为基础,构建了自主软件产品(基础软件、工业软件)、信息技术服务(金审信息化服务、商密网云服务、信息化运维服务)和信息系统集成(主要面向航天及党政军领域)等三大主营业务,具备完整的软件和信息化服务能力。</td>
+        <td></td>
+        <td>2023-05-24</td>
+        <td><a href="https://finance.sina.com.cn/realstock/company/sh688562/nc.shtml" target="_blank">688562</a></td>
+        <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh688562.gif"></td>
+    </tr>
 </table>
 
 {{< /rawhtml >}}
