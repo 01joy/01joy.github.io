@@ -224,6 +224,86 @@ tags: ["国资委"]
         <td><a href="https://finance.sina.com.cn/realstock/company/sh688562/nc.shtml" target="_blank">688562</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh688562.gif"></td>
     </tr>
+    <tr>
+        <td>18</td>
+        <td><a href="http://www.casic.com.cn/" target="_blank">中国航天科工集团有限公司</a></td>
+        <td><a href="https://www.aisino.com/" target="_blank">航天信息</a></td>
+        <td>国家金税工程的增值税专用发票防伪税控系统及其配套设备、与金卡工程和金盾工程相关的IC卡及计算机软、硬件产品的研制生产,以及计算机系统集成项目和服务等。</td>
+        <td>计算机-<br>IT服务Ⅱ-<br>IT服务Ⅲ</td>
+        <td>2003-07-11</td>
+        <td><a href="https://finance.sina.com.cn/realstock/company/sh600271/nc.shtml" target="_blank">600271</a></td>
+        <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh600271.gif"></td>
+    </tr>
+    <tr>
+        <td>19</td>
+        <td><a href="http://www.casic.com.cn/" target="_blank">中国航天科工集团有限公司</a></td>
+        <td><a href="http://www.aerosun.cn/" target="_blank">航天晨光</a></td>
+        <td>军工及核非标设备与服务、环保装备与服务、能源装备与工业基础件、智能化改造工程与服务、文化产业与服务。</td>
+        <td>机械设备-<br>专用设备-<br>其他专用设备</td>
+        <td>2001-06-15</td>
+        <td><a href="https://finance.sina.com.cn/realstock/company/sh600501/nc.shtml" target="_blank">600501</a></td>
+        <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh600501.gif"></td>
+    </tr>
+    <tr>
+        <td>20</td>
+        <td><a href="http://www.casic.com.cn/" target="_blank">中国航天科工集团有限公司</a></td>
+        <td><a href="http://www.addsino.casic.cn/" target="_blank">航天发展</a></td>
+        <td>电子蓝军、指控通信、电磁安防和发电设备;网络信息安全、数据采集分析、数据保护及安全存储、政务管理信息化等。</td>
+        <td>国防军工-<br>军工电子Ⅱ-<br>军工电子Ⅲ</td>
+        <td>1993-11-30</td>
+        <td><a href="https://finance.sina.com.cn/realstock/company/sz000547/nc.shtml" target="_blank">000547</a></td>
+        <td><img src="https://image.sinajs.cn/newchart/monthly/n/sz000547.gif"></td>
+    </tr>
+    <tr>
+        <td>21</td>
+        <td><a href="http://www.casic.com.cn/" target="_blank">中国航天科工集团有限公司</a></td>
+        <td><a href="https://www.ascf.com.cn/" target="_blank">航天长峰</a></td>
+        <td>安保业务、医疗器械与工程服务业务以及电子信息业务;UPS电源和EPS电源制造业务、GIS业务等,集成一体化电源和模块电源的研发、生产和销售。</td>
+        <td>计算机-<br>计算机设备-<br>其他计算机设备</td>
+        <td>1994-04-25</td>
+        <td><a href="https://finance.sina.com.cn/realstock/company/sh600855/nc.shtml" target="_blank">600855</a></td>
+        <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh600855.gif"></td>
+    </tr>
+    <tr>
+        <td>22</td>
+        <td><a href="http://www.casic.com.cn/" target="_blank">中国航天科工集团有限公司</a></td>
+        <td><a href="http://www.as-hitech.com/" target="_blank">航天科技</a></td>
+        <td>车联网及工业物联网、航天应用产品、汽车电子、石油仪器设备和电力设备。</td>
+        <td>国防军工-<br>军工电子Ⅱ-<br>军工电子Ⅲ</td>
+        <td>1999-04-01</td>
+        <td><a href="https://finance.sina.com.cn/realstock/company/sz000901/nc.shtml" target="_blank">000901</a></td>
+        <td><img src="https://image.sinajs.cn/newchart/monthly/n/sz000901.gif"></td>
+    </tr>
+    <tr>
+        <td>23</td>
+        <td><a href="http://www.casic.com.cn/" target="_blank">中国航天科工集团有限公司</a></td>
+        <td><a href="https://www.gzhtdq.com.cn/" target="_blank">航天电器</a></td>
+        <td>高端继电器、连接器、微特电机、光电器件、电缆组件的研制、生产和销售。</td>
+        <td>国防军工-<br>军工电子Ⅱ-<br>军工电子Ⅲ</td>
+        <td>2004-07-26</td>
+        <td><a href="https://finance.sina.com.cn/realstock/company/sz002025/nc.shtml" target="_blank">002025</a></td>
+        <td><img src="https://image.sinajs.cn/newchart/monthly/n/sz002025.gif"></td>
+    </tr>
+    <tr>
+        <td>24</td>
+        <td><a href="http://www.casic.com.cn/" target="_blank">中国航天科工集团有限公司</a></td>
+        <td><a href="https://www.raycuslaser.com/" target="_blank">锐科激光</a></td>
+        <td>从事光纤激光器及其关键器件与材料的研发、生产和销售。</td>
+        <td>机械设备-<br>自动化设备-<br>激光设备</td>
+        <td>2018-06-25</td>
+        <td><a href="https://finance.sina.com.cn/realstock/company/sz300747/nc.shtml" target="_blank">300747</a></td>
+        <td><img src="https://image.sinajs.cn/newchart/monthly/n/sz300747.gif"></td>
+    </tr>
+    <tr>
+        <td>25</td>
+        <td><a href="http://www.casic.com.cn/" target="_blank">中国航天科工集团有限公司</a></td>
+        <td><a href="http://www.htnh.fyjs.casic.cn/" target="_blank">航天南湖</a></td>
+        <td>防空预警雷达研发、生产、销售和服务的高新技术企业。</td>
+        <td></td>
+        <td>2023-05-18</td>
+        <td><a href="https://finance.sina.com.cn/realstock/company/sh688552/nc.shtml" target="_blank">688552</a></td>
+        <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh688552.gif"></td>
+    </tr>
 </table>
 
 {{< /rawhtml >}}
