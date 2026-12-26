@@ -98,7 +98,7 @@ tags: ["国资委"]
         <td>1997-07-10</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sz000777/nc.shtml" target="_blank">000777</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sz000777.gif"></td>
-        <td></td>
+        <td>全称：中核苏阀科技实业股份有限公司（原苏州阀门厂），为“核工程、石油石化、能源与公用工程”制造专用阀门。</td>
     </tr>
     <tr>
         <td>5</td>
@@ -109,7 +109,7 @@ tags: ["国资委"]
         <td>2016-06-06</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sh601611/nc.shtml" target="_blank">601611</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh601611.gif"></td>
-        <td></td>
+        <td>2021年从北京迁到上海。主营业务：1）核电工程建设：承建了我国全部在役核电站的核岛工程；2）工业和民用工程：超高层、大体量、高精度国家重点工程项目。</td>
     </tr>
     <tr>
         <td>6</td>
