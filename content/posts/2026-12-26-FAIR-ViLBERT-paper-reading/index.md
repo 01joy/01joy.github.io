@@ -37,7 +37,7 @@ ViLBERT的模型结构比较简单，就是把BERT的纯文本单流，改造成
 
 由于文本天然有顺序，所以文本token的position encoding就复用BERT的就行。但是对于图片，不同bounding box没有自然顺序，对于每一个region emb token，作者首先拿到这个region的左上角和右下角坐标(x1,y1)和(x2,y2)，以及这个region占全图的比例f；然后将(x1,y1,x2,y2,f)这个5d向量通过mlp映射到region emb的维度，再和region emb加起来，最后输入给视觉BERT。
 
-如上图Fig1所示，假设输入的文本序列有\(T\)个token，表示为\(w_0,…,w_T\)，则ViLBERT的文本流输出\(T\)个隐层表征\(h_{w0},h_{w1},…,h_{wT}\)。假设输入的图片检测出\(\mathcal{T}\)个region，则将会输入\(\mathcal{T}\)个region token，表示为\(v_1,v_2,…,v_\mathcal{T}\)，则ViLBERT的图片流输出T个隐层表征\(h_{v0},h_{v1},…,h_{vT}\)。这些输出结果，将会用于后续的预训练任务以及下游的微调任务。
+如上图Fig1所示，假设输入的文本序列有\(T\)个token，表示为\(w_0,…,w_T\)，则ViLBERT的文本流输出\(T\)个隐层表征\(h_{w0},h_{w1},…,h_{wT}\)。假设输入的图片检测出\(\mathcal{T}\)个region，则将会输入\(\mathcal{T}\)个region token，表示为\(v_1,v_2,…,v_\mathcal{T}\)，则ViLBERT的图片流输出\(\mathcal{T}\)个隐层表征\(h_{v0},h_{v1},…,h_{v\mathcal{T}}\)。这些输出结果，将会用于后续的预训练任务以及下游的微调任务。
 
 # 预训练任务
 ViLBERT的预训练任务与BERT非常像，简直就是BERT的直观多模态版本。
