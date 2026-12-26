@@ -109,7 +109,7 @@ tags: ["国资委"]
         <td>2016-06-06</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sh601611/nc.shtml" target="_blank">601611</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh601611.gif"></td>
-        <td>2021年从北京迁到上海。主营业务：1）核电工程建设：承建了我国全部在役核电站的核岛工程；2）工业和民用工程：超高层、大体量、高精度国家重点工程项目。</td>
+        <td><a href="https://www.cnpiw.cn/a/xingyezhongxin/zonghe/20220119/21324.html" target="_blank">2021年从北京迁到上海。</a>主营业务：1）核电工程建设：承建了我国全部在役核电站的核岛工程；2）工业和民用工程：超高层、大体量、高精度国家重点工程项目。</td>
     </tr>
     <tr>
         <td>6</td>
