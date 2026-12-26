@@ -34,13 +34,14 @@ tags: ["国资委"]
 <table style="display: table; overflow: visible; width: fit-content; table-layout: fixed; margin: 0 auto; border: 1px solid var(--border); border-collapse: collapse;">
     <colgroup>
         <col style="width: 40px;">
-        <col style="width: 190px;">
+        <col style="width: 150px;">
         <col style="width: 100px;">
         <col style="width: 200px;">
         <col style="width: 140px;">
-        <col style="width: 110px;">
-        <col style="width: 90px;">
+        <col style="width: 105px;">
+        <col style="width: 85px;">
         <col style="width: 500px;">
+        <col style="width: 170px;">
     </colgroup>
     <thead>
         <tr>
@@ -52,6 +53,7 @@ tags: ["国资委"]
             <th>上市时间</th>
             <th>股票代码</th>
             <th>月K</th>
+            <th>笔记</th>
         </tr>
     </thead>
     <tr>
@@ -63,6 +65,7 @@ tags: ["国资委"]
         <td>2015-06-10</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sh601985/nc.shtml" target="_blank">601985</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh601985.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>2</td>
@@ -73,6 +76,7 @@ tags: ["国资委"]
         <td>2025-12-03</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sz001280/nc.shtml" target="_blank">001280</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sz001280.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>3</td>
@@ -83,6 +87,7 @@ tags: ["国资委"]
         <td>1997-06-27</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sh600100/nc.shtml" target="_blank">600100</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh600100.gif"></td>
+        <td>清华同方PC等硬件业务已剥离转让给民营企业<a href="https://www.isoftstone.com/" target="_blank">软通动力</a>（<a href="https://finance.sina.com.cn/realstock/company/sz301236/nc.shtml" target="_blank">301236</a>）。现主营聚焦：1）民用核技术，如民航铁路的安检设备同方威视；2）数字信息，如同方知网；3）智慧能源，如节能、水大气土壤治理等。业务太杂了。</td>
     </tr>
     <tr>
         <td>4</td>
@@ -93,6 +98,7 @@ tags: ["国资委"]
         <td>1997-07-10</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sz000777/nc.shtml" target="_blank">000777</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sz000777.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>5</td>
@@ -103,6 +109,7 @@ tags: ["国资委"]
         <td>2016-06-06</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sh601611/nc.shtml" target="_blank">601611</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh601611.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>6</td>
@@ -113,6 +120,7 @@ tags: ["国资委"]
         <td>1997-09-08</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sh600118/nc.shtml" target="_blank">600118</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh600118.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>7</td>
@@ -123,6 +131,7 @@ tags: ["国资委"]
         <td>1997-09-08</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sh600151/nc.shtml" target="_blank">600151</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh600151.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>8</td>
@@ -133,6 +142,7 @@ tags: ["国资委"]
         <td>2003-04-08</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sh600343/nc.shtml" target="_blank">600343</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh600343.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>9</td>
@@ -143,6 +153,7 @@ tags: ["国资委"]
         <td>1995-11-15</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sh600879/nc.shtml" target="_blank">600879</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh600879.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>10</td>
@@ -153,6 +164,7 @@ tags: ["国资委"]
         <td>1998-01-22</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sh600135/nc.shtml" target="_blank">600135</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh600135.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>11</td>
@@ -163,6 +175,7 @@ tags: ["国资委"]
         <td>2015-01-28</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sh603698/nc.shtml" target="_blank">603698</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh603698.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>12</td>
@@ -173,6 +186,7 @@ tags: ["国资委"]
         <td>2015-04-23</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sz300446/nc.shtml" target="_blank">300446</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sz300446.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>13</td>
@@ -183,6 +197,7 @@ tags: ["国资委"]
         <td>2015-05-15</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sz300455/nc.shtml" target="_blank">300455</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sz300455.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>14</td>
@@ -193,6 +208,7 @@ tags: ["国资委"]
         <td>2010-04-13</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sz002389/nc.shtml" target="_blank">002389</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sz002389.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>15</td>
@@ -203,6 +219,7 @@ tags: ["国资委"]
         <td>2019-06-28</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sh601698/nc.shtml" target="_blank">601698</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh601698.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>16</td>
@@ -213,6 +230,7 @@ tags: ["国资委"]
         <td>2020-09-25</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sz003009/nc.shtml" target="_blank">003009</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sz003009.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>17</td>
@@ -223,6 +241,7 @@ tags: ["国资委"]
         <td>2023-05-24</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sh688562/nc.shtml" target="_blank">688562</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh688562.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>18</td>
@@ -233,6 +252,7 @@ tags: ["国资委"]
         <td>2003-07-11</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sh600271/nc.shtml" target="_blank">600271</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh600271.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>19</td>
@@ -243,6 +263,7 @@ tags: ["国资委"]
         <td>2001-06-15</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sh600501/nc.shtml" target="_blank">600501</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh600501.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>20</td>
@@ -253,6 +274,7 @@ tags: ["国资委"]
         <td>1993-11-30</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sz000547/nc.shtml" target="_blank">000547</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sz000547.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>21</td>
@@ -263,6 +285,7 @@ tags: ["国资委"]
         <td>1994-04-25</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sh600855/nc.shtml" target="_blank">600855</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh600855.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>22</td>
@@ -273,6 +296,7 @@ tags: ["国资委"]
         <td>1999-04-01</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sz000901/nc.shtml" target="_blank">000901</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sz000901.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>23</td>
@@ -283,6 +307,7 @@ tags: ["国资委"]
         <td>2004-07-26</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sz002025/nc.shtml" target="_blank">002025</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sz002025.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>24</td>
@@ -293,6 +318,7 @@ tags: ["国资委"]
         <td>2018-06-25</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sz300747/nc.shtml" target="_blank">300747</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sz300747.gif"></td>
+        <td></td>
     </tr>
     <tr>
         <td>25</td>
@@ -303,6 +329,7 @@ tags: ["国资委"]
         <td>2023-05-18</td>
         <td><a href="https://finance.sina.com.cn/realstock/company/sh688552/nc.shtml" target="_blank">688552</a></td>
         <td><img src="https://image.sinajs.cn/newchart/monthly/n/sh688552.gif"></td>
+        <td></td>
     </tr>
 </table>
 
